@@ -38,4 +38,4 @@ Jika menggunakan Docker, bangun citra lewat `docker build -t si-posyandu-balita 
 
 ## Lisensi
 
-Proyek ini dilisensikan di bawah [MIT License](LICENSE), hak cipta (c) 2026 Fauzan Aidil Luthfi.
+Proyek ini menggunakan [Apache License 2.0](LICENSE).
